@@ -9,7 +9,7 @@ st.title("🤖 Real AI Study Buddy (Gemini Powered)")
 # API key from secrets
 genai.configure(api_key=st.secrets["GEMINI_API_KEY"])
 
-model = genai.GenerativeModel("gemini-pro")
+model = genai.GenerativeModel("gemini-1.5-flash")
 
 topic = st.text_input("Enter a topic:")
 
